@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ره‌دانش | سیستم آموزشی مکتب</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="auth-container">
+
+    <aside class="auth-aside">
+      <svg class="auth-star" viewBox="0 0 200 200" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1.2">
+          <rect x="40" y="40" width="120" height="120"/>
+          <rect x="40" y="40" width="120" height="120" transform="rotate(45 100 100)"/>
+          <rect x="62" y="62" width="76" height="76"/>
+          <rect x="62" y="62" width="76" height="76" transform="rotate(45 100 100)"/>
+          <circle cx="100" cy="100" r="18"/>
+        </g>
+      </svg>
+
+      <div class="aside-brand">
+        <div class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round">
+            <rect x="10" y="10" width="20" height="20"/><rect x="10" y="10" width="20" height="20" transform="rotate(45 20 20)"/>
+          </g></svg>
+        </div>
+        <div>
+          <strong>ره‌دانش</strong>
+          <span>سیستم آموزشی مکتب</span>
+        </div>
+      </div>
+
+      <div class="aside-body">
+        <h2>درس، سوال و امتحان؛ همه در یک جا</h2>
+        <p>از صنف هفتم تا دوازدهم، خلاصه مضامین و بانک سوالات را مرور کنید و با هم‌صنفی‌های خود در ارتباط باشید.</p>
+        <ul class="aside-points">
+          <li><svg viewBox="0 0 24 24" class="icon"><path d="M20 6 9 17l-5-5"/></svg>خلاصه مضامین هر صنف</li>
+          <li><svg viewBox="0 0 24 24" class="icon"><path d="M20 6 9 17l-5-5"/></svg>بانک سوالات امتحانی</li>
+          <li><svg viewBox="0 0 24 24" class="icon"><path d="M20 6 9 17l-5-5"/></svg>گفتگو و رقابت با شاگردان</li>
+        </ul>
+      </div>
+    </aside>
+
+    <div class="auth-card">
+      <div class="auth-header">
+        <h1>خوش آمدید</h1>
+        <p>با شماره تماس خود وارد شوید یا حساب جدید بسازید.</p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab active" data-tab="login" type="button">ورود</button>
+        <button class="tab" data-tab="register" type="button">ثبت‌نام</button>
+      </div>
+
+      <!-- ورود -->
+      <form id="loginForm" class="auth-form active">
+        <div class="field">
+          <label for="loginPhone">شماره تماس (نام کاربری)</label>
+          <input type="tel" id="loginPhone" placeholder="07XXXXXXXX" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="loginPassword">رمز</label>
+          <input type="password" id="loginPassword" placeholder="رمز خود را وارد کنید" autocomplete="current-password" required>
+        </div>
+        <button type="submit" class="btn-primary" id="loginBtn">ورود</button>
+        <p class="error" id="loginError"></p>
+      </form>
+
+      <!-- ثبت‌نام -->
+      <form id="registerForm" class="auth-form">
+        <div class="field full">
+          <label for="regAvatar">عکس پروفایل (اختیاری)</label>
+          <div class="avatar-upload-wrap">
+            <div class="avatar-upload-preview" id="regAvatarPreview">?</div>
+            <div class="avatar-upload-info">
+              <input type="file" id="regAvatar" accept="image/*">
+              <span class="avatar-upload-hint">حداکثر ۵۰۰ کیلوبایت</span>
+            </div>
+          </div>
+        </div>
+        <div class="field">
+          <label for="regName">اسم کامل</label>
+          <input type="text" id="regName" placeholder="مثلاً احمد رحیمی" required>
+        </div>
+        <div class="field" id="regFatherField">
+          <label for="regFather">ولد</label>
+          <input type="text" id="regFather" placeholder="اسم پدر" required>
+        </div>
+        <div class="field">
+          <label for="regClass">صنف</label>
+          <select id="regClass" required>
+            <option value="">انتخاب...</option>
+            <option value="7">صنف هفتم</option>
+            <option value="8">صنف هشتم</option>
+            <option value="9">صنف نهم</option>
+            <option value="10">صنف دهم</option>
+            <option value="11">صنف یازدهم</option>
+            <option value="12">صنف دوازدهم</option>
+            <option value="teacher">معلم</option>
+          </select>
+        </div>
+        <div class="field" id="regNumberField">
+          <label for="regNumber">نمبر چند؟</label>
+          <select id="regNumber" required>
+            <option value="">انتخاب...</option>
+            <option value="1">۱</option>
+            <option value="2">۲</option>
+            <option value="3">۳</option>
+            <option value="4">۴</option>
+            <option value="5">۵</option>
+            <option value="6">۶</option>
+            <option value="7">۷</option>
+            <option value="8">۸</option>
+            <option value="9">۹</option>
+            <option value="10">۱۰</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="regPhone">شماره تماس (نام کاربری)</label>
+          <input type="tel" id="regPhone" placeholder="07XXXXXXXX" autocomplete="username" required>
+        </div>
+        <div class="field full">
+          <label for="regPassword">رمز</label>
+          <input type="password" id="regPassword" placeholder="حداقل ۶ حرف" minlength="6" autocomplete="new-password" required>
+        </div>
+        <button type="submit" class="btn-primary" id="registerBtn">ثبت‌نام</button>
+        <p class="error" id="registerError"></p>
+        <p class="success" id="registerSuccess"></p>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>
